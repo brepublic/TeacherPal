@@ -1,0 +1,3 @@
+**/*.pdf
+.agents
+__pycache__/
